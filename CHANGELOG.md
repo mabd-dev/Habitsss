@@ -5,6 +5,12 @@ This project follows Semantic Versioning.
 
 # Unreleased
 
+## 1.4.1 - 2026-12-01
+
+- Language now has its own screen in Settings, so it's easier to find and pick the one you want
+- Buying the developer a coffee is more reliable
+- Bug fixes and improvements
+
 ## 1.4.0 - 2026-11-27
 
 - Export and import no longer crash after you rotate the screen or come back to the app
