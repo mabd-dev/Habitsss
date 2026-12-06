@@ -5,6 +5,13 @@ This project follows Semantic Versioning.
 
 # Unreleased
 
+## 1.4.2 - 2026-12-05
+
+- Reminders ring again after your phone restarts
+- Checking in from a reminder works even when the app was closed, and each reminder opens its own habit
+- The boards list widget's "+" works again after the app was closed in the background
+- Bug fixes and improvements
+
 ## 1.4.1 - 2026-12-01
 
 - Language now has its own screen in Settings, so it's easier to find and pick the one you want
