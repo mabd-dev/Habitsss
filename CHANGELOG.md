@@ -5,6 +5,13 @@ This project follows Semantic Versioning.
 
 # Unreleased
 
+## 1.5.0 - 2026-12-08
+
+- Notifications now use the app's language
+- Times are shown the way your language writes them, the same on every screen
+- Back in the board creator now goes to the previous step
+- Bug fixes and improvements
+
 ## 1.4.2 - 2026-12-05
 
 - Reminders ring again after your phone restarts
