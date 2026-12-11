@@ -5,6 +5,14 @@ This project follows Semantic Versioning.
 
 # Unreleased
 
+## 1.5.1 - 2026-12-11
+
+- A quick tip shows how to swipe a check-in away to delete it, and every delete can now be undone
+- A precise log can no longer be saved at a time later today
+- Reminders no longer make the app freeze when they fire in the background
+- Archive buttons now show the archive icon
+- Bug fixes and improvements
+
 ## 1.5.0 - 2026-12-08
 
 - Notifications now use the app's language
