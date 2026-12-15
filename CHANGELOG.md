@@ -5,6 +5,13 @@ This project follows Semantic Versioning.
 
 # Unreleased
 
+
+## 1.6.0 - 2026-12-15
+
+- A gentle nudge if you've been away for a few days, then quiet
+- Navigation and status bar icons now follow the app's theme
+- Bug fixes and improvements
+
 ## 1.5.1 - 2026-12-11
 
 - A quick tip shows how to swipe a check-in away to delete it, and every delete can now be undone
